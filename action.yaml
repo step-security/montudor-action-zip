@@ -6,7 +6,7 @@ branding:
   color: gray-dark
 runs:
   using: "docker"
-  image: "Dockerfile"
+  image: "docker://ghcr.io/step-security/montudor-action-zip:v1.0.0@sha256:8544aa0fd86e7dbc9dea5471242abba53467989114c8b7afc680aa8e89cfc80a" # v1.0.0
 inputs:
   args:
     description: "See README.md for more info"
